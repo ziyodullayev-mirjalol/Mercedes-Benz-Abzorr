@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0c0e12;
+    color: #ffffff;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Yuqori menyu */
+
+header {
+    background: #08090c;
+    padding: 20px 0;
+    border-bottom: 1px solid #30343b;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 24px;
+}
+
+nav a {
+    color: #c5cbd5;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #55baff;
+}
+
+/* Katta banner */
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(90deg, rgba(0, 0, 0, 0.9),
+        rgba(0, 0, 0, 0.2)),
+        url("https://media.mbusa.com/storage/media/thumbnails/IR2v6mRMJy3P90EIoQK17cWFWElTeRAylwOUXtcK_thumb.jpg")
+        center / cover;
+}
+
+.eyebrow {
+    color: #55baff;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 7vw, 88px);
+    margin: 15px 0;
+}
+
+.hero-text {
+    max-width: 480px;
+    color: #d5d9e0;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    background: #007ac3;
+    color: white;
+    padding: 14px 26px;
+    border-radius: 8px;
+    margin-top: 22px;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+.btn:hover {
+    background: #009fff;
+}
+
+/* Modellar */
+
+.models {
+    padding: 70px 0;
+}
+
+.models .eyebrow,
+.models h2 {
+    text-align: center;
+}
+
+.models h2 {
+    font-size: 40px;
+    margin: 12px 0 35px;
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+}
+
+/* Avtomobil kartalari */
+
+.card {
+    background: #171b22;
+    border: 1px solid #303640;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #55baff;
+}
+
+.card img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+.card-info {
+    padding: 22px;
+}
+
+.tag {
+    display: inline-block;
+    background: #102d42;
+    color: #55baff;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin: 14px 0 10px;
+}
+
+.card p {
+    color: #b9c0cb;
+    line-height: 1.6;
+}
+
+.card ul {
+    list-style: none;
+    border-top: 1px solid #303640;
+    margin-top: 15px;
+    padding-top: 10px;
+}
+
+.card li {
+    color: #d5d9e0;
+    font-size: 14px;
+    padding: 5px 0;
+}
+
+/* Pastki qism */
+
+footer {
+    background: #08090b;
+    text-align: center;
+    padding: 40px 0;
+    border-top: 1px solid #30343b;
+}
+
+footer p {
+    color: #aab4c4;
+    margin-top: 20px;
+}
+
+/* Telefon uchun */
+
+@media (max-width: 650px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    nav {
+        gap: 15px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .models h2 {
+        font-size: 30px;
+    }
+}
